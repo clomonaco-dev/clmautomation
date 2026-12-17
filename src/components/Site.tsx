@@ -491,6 +491,18 @@ function Footer({ locale }: { locale: Locale }) {
               <br />
               {locale === "it" ? "P. IVA" : "VAT"} 02679950036
             </p>
+            <p>
+              {locale === "it"
+                ? "Booka, la piattaforma di prenotazioni online di CLM Automation: "
+                : "Booka, the online booking platform by CLM Automation: "}
+              <a
+                href="https://www.mybooka.it"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                www.mybooka.it
+              </a>
+            </p>
             <a href={`mailto:${email}`}>{email}</a>
           </div>
           <div>
